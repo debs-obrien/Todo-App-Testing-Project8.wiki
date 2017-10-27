@@ -1,7 +1,7 @@
 Welcome to the Todo-App-Testing-Project8 wiki!
 
+* [Overview of the project](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/Overview-of-the-project)
 * [How the code is composed](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/How-the-code-is-composed)
-* [controller.js](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/controller.js)
 * [helpers.js](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/helpers.js)
 * [model.js](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/model.js)
 * [store.js](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/store.js)
