@@ -1,4 +1,4 @@
-Our site straight away loads all content straight away and has a performance of 95, accessibility of 94 and best practices of 77 out of 100.
+Our site straight away loads all content and has a performance of 95, accessibility of 94 and best practices of 77 out of 100.
 
 Improvements however can be made:
 * Viewport meta tag should be included to define scaling
