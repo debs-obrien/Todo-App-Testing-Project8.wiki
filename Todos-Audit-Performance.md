@@ -6,3 +6,6 @@ Improvements however can be made:
 * Html element should include a language attribute.
 * Text based responses should be served with compression (gzip)
 * A total of 8 javascript files are being called and 2 css files, these could be reduced to one each and then minified for faster load time.
+
+Before going to production:
+Use Gulp to concatenate all JavaScripts and minify them to cut down on http requests and load time.
