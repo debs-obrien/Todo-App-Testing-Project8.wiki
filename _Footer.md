@@ -1,5 +1,5 @@
-[ Overview ](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/Overview-of-the-project)
-[Code](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/How-the-code-is-composed)
+[ Overview |](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/Overview-of-the-project)
+[Code |](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/How-the-code-is-composed)
 [Setup](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/Setup-Instructions)
 [Technologies](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/Technologies-used)
 [Tests](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/Tests)
