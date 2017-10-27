@@ -10,17 +10,17 @@ describe('toggle all', function () {
             view.trigger('toggleAll', {completed: true});
 
 		});
-		it('should toggle all todos to completed', function () {
+	it('should toggle all todos to completed', function () {
             expect(model.update).toHaveBeenCalledWith(1, {completed: true}, jasmine.any(Function));
             expect(model.update).toHaveBeenCalledWith(2, {completed: true}, jasmine.any(Function));
 
         });
 
-		it('should update the view', function () {
+	it('should update the view', function () {
             expect(view.render).toHaveBeenCalledWith('elementComplete', {id:1, completed: true});
             expect(view.render).toHaveBeenCalledWith('elementComplete', {id:2, completed: true});
 
         });
-	});
+});
 
 ```
