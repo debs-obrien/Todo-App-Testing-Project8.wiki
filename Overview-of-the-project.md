@@ -5,3 +5,5 @@ The todo app is an application that lets you create a list of todos. Features in
 * toggle all todos as completed
 * clear completed todos
 * filter todos by all, active and completed.
+
+![Screenshot](ScreenShot.png)
