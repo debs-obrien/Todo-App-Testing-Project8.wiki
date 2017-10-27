@@ -5,5 +5,6 @@ Welcome to the Todo-App-Testing-Project8 wiki!
 * [Setup Instructions](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/Setup-Instructions)
 * [Technologies Used](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/Technologies-used)
 * [template.js](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/template.js)
-* [view.js](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/view.js)
 * [Tests](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/Tests)
+
+* [Todo List Me Audit Performance](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/Todo-List-Me-Audit-Performance)
