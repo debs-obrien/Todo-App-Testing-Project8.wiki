@@ -9,7 +9,7 @@ describe('toggle all', function () {
             subject.setView('');
             view.trigger('toggleAll', {completed: true});
 
-		});
+	});
 	it('should toggle all todos to completed', function () {
             expect(model.update).toHaveBeenCalledWith(1, {completed: true}, jasmine.any(Function));
             expect(model.update).toHaveBeenCalledWith(2, {completed: true}, jasmine.any(Function));
