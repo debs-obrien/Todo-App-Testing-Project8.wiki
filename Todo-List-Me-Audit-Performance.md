@@ -1,4 +1,4 @@
-TodoList - can be found here http://todolistme.net/
+### TodoList - can be found here http://todolistme.net/
 Our competitor’s site has a load time of less than 4 seconds which compares badly to our load time of 1.6 seconds with a performance score of 64 and a best practices score of 62 out of 100. The site is not responsive and therefore not mobile friendly.
 
 There are many critical things that could be done to increase performance of this site:
