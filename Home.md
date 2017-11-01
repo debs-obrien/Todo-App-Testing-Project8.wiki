@@ -6,4 +6,4 @@ Welcome to the Todo App wiki for OpenClassRooms FrontEnd Degree Project 8!
 * [Technologies Used](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/Technologies-used)
 * [Tests](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/Tests)
 * [Competitors Todo List Me Audit Performance](https://github.com/debs-obrien/Competitors-Todo-App-Testing-Project8/wiki/Todo-List-Me-Audit-Performance)
-* [Our Todos Audit Performance](https://github.com/debs-obrien/Our-Todo-App-Testing-Project8/wiki/Todos-Audit-Performance)
+* [Our Todos Audit Performance](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/Our-Todos-Audit-Performance)
