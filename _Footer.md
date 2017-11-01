@@ -4,5 +4,5 @@
 [Setup |](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/Setup-Instructions)
 [Technologies |](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/Technologies-used)
 [Tests |](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/Tests)
-[Competitors Audit |](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/Todo-List-Me-Audit-Performance)
+[Competitors Audit |](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/Competitors-Todo-List-Me-Audit-Performance)
 [Our Audit](https://github.com/debs-obrien/Todo-App-Testing-Project8/wiki/Todos-Audit-Performance)
